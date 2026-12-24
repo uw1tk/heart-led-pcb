@@ -15,7 +15,7 @@ A custom 24-LED heart-shaped flasher PCB designed in **Altium Designer** and fab
 
 | 3D CAD Render | Assembled DIY Prototype |
 | :---: | :---: |
-| ![3D PCB Render](assets/pcb_3d.png) | ![Assembled DIY Prototype](assets/assembled.jpg) |
+| ![3D PCB Render](assets/PCB_3D.png) | ![Assembled DIY Prototype](assets/assembled.JPEG) |
 
 ---
 
