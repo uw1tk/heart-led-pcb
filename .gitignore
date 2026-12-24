@@ -1,0 +1,29 @@
+﻿# Altium Designer generated folders
+History/
+__Previews/
+Project Logs for */
+Project Outputs for */
+
+# Altium temporary, preview & CAM files
+*.PrjPcbStructure
+*.SchDocPreview
+*.PcbDocPreview
+*.Cam
+*.cam
+*.LOG
+*.log
+*.htm
+*.html
+*.rep
+*.REP
+*.apr
+*.APR_LIB
+*.DRR
+*.EXTREP
+*.LDP
+~$*
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
