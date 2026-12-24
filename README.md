@@ -4,6 +4,7 @@
 [![Status](https://img.shields.io/badge/Status-Prototyped%20%26%20Verified-2EA043?style=flat-square)](#visual-showcase)
 [![Manufacturing](https://img.shields.io/badge/Manufacturing-Gerbers%20%26%20BOM-0969DA?style=flat-square)](manufacturing/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-uw1tk.github.io-111111?style=flat-square)](https://uw1tk.github.io/)
+[![License](https://img.shields.io/badge/License-CERN--OHL--P%20v2-6F42C1?style=flat-square)](LICENSE)
 
 A custom 24-LED heart-shaped flasher PCB designed in **Altium Designer** and fabricated in-house using laser toner transfer and chemical etching. Built around an **NE555** astable oscillator driving an **IRFU014PBF** N-channel MOSFET low-side switch, the board drives 8 parallel strings of 3 series LEDs at a user-adjustable blink rate.
 
@@ -88,6 +89,12 @@ Notes logged after physical assembly and testing for a future revision:
 - **Discharge Pin Protection:** Increase `R10` from 220 Ω to ≥1 kΩ to reduce peak sink current into the NE555 `DISCH` pin during capacitor discharge (~40 mA at 9 V in Rev 1).
 - **Input Protection:** Add a series Schottky diode or P-channel MOSFET on `J1` for reverse-polarity protection.
 - **Reference Designator Cleanup:** Standardize the MOSFET designator from `U2` to `Q1`.
+
+---
+
+## License
+
+This hardware design (schematics, PCB layout, and manufacturing files) is licensed under the **CERN Open Hardware Licence Version 2 - Permissive (`CERN-OHL-P-2.0`)**. See the [`LICENSE`](LICENSE) file for details.
 
 ---
 
